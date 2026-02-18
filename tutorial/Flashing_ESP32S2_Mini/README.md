@@ -19,6 +19,7 @@ https://github.com/Zeppelin500/MBusino/tree/main/src/MBusino/build/esp32.esp32.l
 https://github.com/Zeppelin500/MBusino/tree/main/src/MBusino5S/build/esp32.esp32.lolin_s2_mini
 
 ### Use for Flashing https://adafruit.github.io/Adafruit_WebSerial_ESPTool/
+### Alternative for Flashing (local not web): https://docs.espressif.com/projects/esp-test-tools/en/latest/esp32/production_stage/tools/flash_download_tool.html
 
 * connect the S2 Mini with USB
 * press and hold the boot button, press the reset button, release the boot botton. 
